@@ -1,14 +1,20 @@
 import * as Cesium from 'cesium';
 
 
-export const ALTITUDE_COLORS = {
-	"0": Cesium.Color.ORANGE.brighten(0.3, new Cesium.Color()),
-	"4000": Cesium.Color.YELLOW.brighten(0.3, new Cesium.Color()),
-	"8000": Cesium.Color.DARKGREEN.brighten(0.3, new Cesium.Color()),
-	"20000": Cesium.Color.CYAN.brighten(0.3, new Cesium.Color()),
-	"30000": Cesium.Color.BLUE.brighten(0.2, new Cesium.Color()),
-	"40000": Cesium.Color.PURPLE.brighten(0.2, new Cesium.Color()),
-	"50000": Cesium.Color.BLACK.brighten(0.1, new Cesium.Color()),
+let _altitudeColors;
+export function getAltitudeColors() {
+	if (!_altitudeColors) {
+		_altitudeColors = {
+			"0": Cesium.Color.ORANGE.brighten(0.3, new Cesium.Color()),
+			"4000": Cesium.Color.YELLOW.brighten(0.3, new Cesium.Color()),
+			"8000": Cesium.Color.DARKGREEN.brighten(0.3, new Cesium.Color()),
+			"20000": Cesium.Color.CYAN.brighten(0.3, new Cesium.Color()),
+			"30000": Cesium.Color.BLUE.brighten(0.2, new Cesium.Color()),
+			"40000": Cesium.Color.PURPLE.brighten(0.2, new Cesium.Color()),
+			"50000": Cesium.Color.BLACK.brighten(0.1, new Cesium.Color()),
+		};
+	}
+	return _altitudeColors;
 }
 
 

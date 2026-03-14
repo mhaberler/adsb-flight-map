@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/mah/Ballon/src/BalloonWare/flight-simulators/adsb-flight-map -name app.css -o -name +page.js -o -name +layout.js -o -name hooks*)",
+      "Bash(bunx vite:*)",
+      "mcp__chrome-devtools__navigate_page",
+      "mcp__chrome-devtools__take_screenshot",
+      "mcp__chrome-devtools__list_console_messages",
+      "Read(//var/folders/n0/7n4k3ql90hj1m24dhxp_zvg00000gn/T/chrome-devtools-mcp-M4X2aA/**)",
+      "Read(//private/var/folders/n0/7n4k3ql90hj1m24dhxp_zvg00000gn/T/chrome-devtools-mcp-M4X2aA/**)",
+      "mcp__chrome-devtools__list_network_requests",
+      "mcp__chrome-devtools__evaluate_script"
+    ]
+  }
+}

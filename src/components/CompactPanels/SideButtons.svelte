@@ -22,13 +22,13 @@
 {#if $stores.selectedAircraft !== null}
 	<div class="button-container" style="left: {$stores.selectedAircraft === null ? '10px' : '19%'}">
 		<div class="button" class:activeButton={$stores.buttons.followAircraft}
-				 on:click={() => {buttonClicked("follow")}}>F
+				 on:click={() => {buttonClicked("follow")}} on:keydown={() => {buttonClicked("follow")}} role="button" tabindex="0">F
 		</div>
 		<div class="button" class:activeButton={$stores.buttons.showOnlySelectedAircraft}
-				 on:click={() => {buttonClicked("selected")}}>S
+				 on:click={() => {buttonClicked("selected")}} on:keydown={() => {buttonClicked("selected")}} role="button" tabindex="0">S
 		</div>
 		<div class="button" class:activeButton={$stores.buttons.showRandomAircraft}
-				 on:click={() => {buttonClicked("random")}}>R
+				 on:click={() => {buttonClicked("random")}} on:keydown={() => {buttonClicked("random")}} role="button" tabindex="0">R
 		</div>
 	</div>
 {/if}

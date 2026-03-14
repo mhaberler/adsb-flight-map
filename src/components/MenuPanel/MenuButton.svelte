@@ -8,7 +8,7 @@
 </script>
 
 
-<div class="content" on:click={clickHandler}
+<div class="content" on:click={clickHandler} on:keydown={clickHandler} role="button" tabindex="0"
 		 style="background: {$stores.isMenuOpen ? 'transparent' : 'rgba(0, 0, 0, 0.5)'}; backdrop-filter: {$stores.isMenuOpen ? 'none' : 'blur(5px)'}">
 	<svg class:active={$stores.isMenuOpen} class="ham hamRotate ham4" viewBox="0 0 100 100" >
 		<path class="line top" d="m 70,33 h -40 c 0,0 -8.5,-0.149796 -8.5,8.5 0,8.649796 8.5,8.5 8.5,8.5 h 20 v -20" />
@@ -46,9 +46,6 @@
     }
     .hamRotate.active {
         transform: rotate(45deg);
-    }
-    .hamRotate180.active {
-        transform: rotate(180deg);
     }
     .line {
         fill:none;

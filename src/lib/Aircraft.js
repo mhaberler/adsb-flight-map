@@ -1,7 +1,7 @@
 import StoreManager, { viewer } from '../managers/StoreManager.js';
 import * as Cesium from 'cesium';
 
-import { AIRCRAFT_MAP, ALTITUDE_COLORS } from '$lib/Constants.js';
+import { AIRCRAFT_MAP, getAltitudeColors } from '$lib/Constants.js';
 
 
 /**
@@ -134,11 +134,12 @@ export default class Aircraft {
 	 * If no such key exists, it returns Cesium.Color.PURPLE.
 	 */
 	chooseColor() {
-		const keys = Object.keys(ALTITUDE_COLORS);
+		const altitudeColors = getAltitudeColors();
+		const keys = Object.keys(altitudeColors);
 		for (let i = 0; i < keys.length; i++) {
 			const key = Number(keys[i]);
 			if (this.barometricAltitude < key) {
-				return ALTITUDE_COLORS[key];
+				return altitudeColors[key];
 			}
 		}
 		return Cesium.Color.PURPLE;

@@ -19,7 +19,7 @@
 
 {#if $stores.selectedAircraft.photos !== null}
 	<div class="image">
-		<img src={photoSrc}>
+		<img src={photoSrc} alt="Aircraft thumbnail">
 	</div>
 {/if}
 
