@@ -1,3 +1,6 @@
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/ISmillex/adsb-flight-map)
+
+
 # adsb-flight-map
 
 adsb-flight-map is a real-time aircraft tracking application that fetches aircraft data within the camera's scope from a server and renders them on a 3D map. You can interact with the map, see the positions and details of all aircrafts in real time, select an aircraft from either the map or the table, search and sort the table by any filter, and more.
@@ -108,3 +111,7 @@ Before you contribute, please make sure that you follow the code style and the c
 
 ## License
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+
+## DeepWiki Analysis
+
+https://deepwiki.com/badge-maker?url=https%3A%2F%2Fdeepwiki.com%2FISmillex%2Fadsb-flight-map
